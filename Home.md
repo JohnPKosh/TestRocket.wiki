@@ -1,4 +1,4 @@
-Welcome to the TestRocket wiki!
+# Welcome to the TestRocket wiki!
 
 This Wiki will use MarkDown to provide content. To get started with Markdown you can below cheat sheet:
 
