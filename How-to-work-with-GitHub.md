@@ -1,4 +1,4 @@
-# Ongoing Discussion
+### Ongoing Discussion
 
 There is an open idea discussion on what I want to provide here on this page as well as external links to other resources.
 
